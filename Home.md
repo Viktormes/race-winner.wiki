@@ -3,6 +3,7 @@
 # Running the application
 
 Make sure that you have JDK 17 installed on your computer.
+Make sure that you have Maven installed on your computer.
 
 Open the terminal on your computer, navigate to a folder of your choice and enter:
 `git clone https://github.com/Viktormes/race-winner.git`
