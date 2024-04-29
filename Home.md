@@ -1,9 +1,14 @@
-Welcome to the race-winner wiki!
+## Welcome to the race-winner wiki!
 
-## Running the application
+# Running the application
 
-Open the your terminal and enter:
+Make sure that you have JDK 17 installed on your computer.
+
+Open the terminal on your computer, navigate to a folder of your choice and enter:
+`git clone https://github.com/Viktormes/race-winner.git`
+
+When that is done, enter this in the terminal:
 `chmod +x run.sh`
 
-When that is done, enter this in the terminal: 
+Then, enter this in the terminal: 
 `./run.sh`
