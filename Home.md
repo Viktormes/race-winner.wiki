@@ -2,14 +2,14 @@
 
 # Running the application
 
-Make sure that you have JDK 17 installed on your computer.
-Make sure that you have Maven installed on your computer.
+* Make sure that you have JDK 17 installed on your computer.
+* Make sure that you have Maven installed on your computer.
 
-Open the terminal on your computer, navigate to a folder of your choice and enter:
-`git clone https://github.com/Viktormes/race-winner.git`
+1. Open the terminal on your computer, navigate to a folder of your choice and enter:
+ `git clone https://github.com/Viktormes/race-winner.git`
 
-When that is done, enter this in the terminal:
-`chmod +x run.sh`
+2. When that is done, enter this in the terminal:
+ `chmod +x run.sh`
 
-Then, enter this in the terminal: 
-`./run.sh`
+3. Then, enter this in the terminal: 
+ `./run.sh`
